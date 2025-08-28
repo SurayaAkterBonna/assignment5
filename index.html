@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joruri seba</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+    <div class="container">
+        <nav class="navbar">
+            <div class="left-side">
+                <img src="style/assets/logo.png" alt="Bangladesh Govt. Logo">
+                <span>Emergency Service</span>
+            </div>
+            <div class="right-side">
+                <div class="icon-text">
+                    <span id="fav-count">0</span>
+                    <img src="style/assets/heart.png" alt="Favourites" class="nav-icon">
+                </div>
+                <div class="icon-text">
+                    <span id="coin-count">100</span>
+                    <img src="style/assets/coin.png" alt="Coins" class="nav-icon">
+                </div>
+                <div class="icon-text">
+                    <span id="copy-count">0 copy</span>
+                </div>
+            </div>
+        </nav>
+        <header class="hero-section">
+            <img src="style/assets/logo-dark.png" alt="Bangladesh Govt. Logo" class="logo">
+            <h1>Emergency Service Directory</h1>
+            <p>Government Emergency Services At Your Fingertip – A project by: Government of the People's Republic of Bangladesh</p>
+        </header>
+        <main class="main-content">
+            <section class="card-section" id="card-section">
+                </section>
+            <aside class="history-section">
+                <div class="history-header">
+                    <h2><i class="fas fa-history"></i> Call History</h2>
+                    <button class="clear-btn" id="clear-history-btn">Clear History</button>
+                </div>
+                <ul class="call-history-list" id="call-history-list">
+                </ul>
+            </aside>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
